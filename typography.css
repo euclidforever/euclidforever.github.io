@@ -1,0 +1,39 @@
+/* EUCLID — typography refresh. External fonts; no local font binaries. */
+:root {
+  --font-body: 'Golos Text', 'Noto Sans', system-ui, sans-serif;
+  --font-display: 'Manrope', 'Noto Sans', system-ui, sans-serif;
+  font-family: var(--font-body);
+}
+body, .welcome { font-family: var(--font-body); }
+button, input, select, textarea { font-family: inherit; }
+h1, h2, h3, h4, .brand, .welcome-brand, .stat strong, .studio-stats strong,
+.account-ring b, .portrait-initial b, .studio-ring b, .welcome-bottom strong {
+  font-family: var(--font-display);
+  letter-spacing: -.025em;
+}
+.welcome-copy h1, .signature-hero .studio-copy h1, .family-cover h1,
+.page-head h1, .welcome-intro h2, .studio-sectionhead h2, .legacy-copy h2 {
+  letter-spacing: -.035em;
+  line-height: 1.06;
+  font-weight: 800;
+}
+.welcome .welcome-copy p {
+  font-family: var(--font-display);
+  font-size: clamp(15px, 1.35vw, 19px);
+  font-weight: 500;
+  line-height: 1.72;
+  letter-spacing: .002em;
+  max-width: 490px;
+  text-wrap: pretty;
+}
+.welcome-intro p, .studio-copy p, .legacy-copy p, .student-feature-letter p {
+  line-height: 1.65;
+  letter-spacing: 0;
+}
+.header nav a { letter-spacing: 0; }
+@media(max-width:850px) {
+  .welcome .welcome-copy p {font-size: 14px; line-height: 1.6;}
+}
+@media(max-width:430px) {
+  .welcome-copy h1 {line-height: 1.08;}
+}

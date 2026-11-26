@@ -1,0 +1,40 @@
+/* EUCLID FOREVER — geometric UI typography. Original display titles stay unchanged. */
+:root {
+  --ui-font: 'Montserrat', 'Noto Sans', 'Segoe UI', sans-serif;
+  --display-font: Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif;
+  --coordinate-font: 'IBM Plex Mono', ui-monospace, monospace;
+}
+body, .welcome { font-family: var(--ui-font); }
+/* Preserve the original display headings and logo wordmark. */
+h1, h2, h3, h4, h5, h6, .brand, .welcome-brand strong {
+  font-family: var(--display-font);
+}
+/* Use the geometric sans consistently, rather than mixing body fonts. */
+p, small, label, figcaption, input, textarea, select, button, .header nav a,
+.profile-label, .caption, .muted, .portrait-info, .cert-info, .options,
+.match-list, .source-list, .filters, .footer-inner, .footer-bottom,
+.learning-links, .welcome-note, .welcome-hint, .account-note, .question-tag,
+.eyebrow, .welcome-kicker, .welcome-credit, .welcome-footer, .chapter-label,
+.portrait-number, .topbar, .brand small, .welcome-brand small,
+.family-cover-footer, .quiz-meta, .student-wish, .student-salute, .letter-text {
+  font-family: var(--ui-font);
+  letter-spacing: 0;
+}
+p, .student-wish, .letter-text { font-weight: 400; line-height: 1.65; }
+.welcome .welcome-copy p, .welcome-intro p, .studio-copy p, .legacy-copy p,
+.student-feature-letter p, .hero-copy p, .page-head p {
+  font-family: var(--ui-font); font-weight: 400; letter-spacing: -.012em;
+  line-height: 1.68;
+}
+.welcome .welcome-copy p { max-width: 460px; }
+.header nav a, .welcome-tabs button, .welcome-form label, .profile-label,
+.welcome-guest, .welcome-primary, .btn { font-family: var(--ui-font); font-weight: 600; letter-spacing: -.015em; }
+.welcome-form input, .account-form input, .search input, textarea { font-weight: 400; }
+.eyebrow, .welcome-kicker, .chapter-label, .brand small, .welcome-brand small { font-weight: 600; letter-spacing: .09em; }
+.student-feature-letter .student-wish, .student-feature-letter .student-wish p,
+.letter-text p, .student-salute { font-family: var(--ui-font); font-style: normal; font-weight: 400; line-height: 1.8; }
+.student-feature-letter .student-wish { font-size: clamp(15px, 1.3vw, 19px); }
+.welcome-note, .welcome-hint { font-size: 12px; line-height: 1.6; }
+/* Keep mathematical notation and graph labels distinct from UI prose. */
+.formula { font-family: Georgia, 'Times New Roman', serif; }
+@media(max-width:430px) { .welcome-note,.welcome-hint { font-size:11px; } }

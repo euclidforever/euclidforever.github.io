@@ -1,0 +1,5 @@
+# Student photos, certificates and curator photo: local only. Never commit.
+private/
+*.zip
+.DS_Store
+node_modules/
